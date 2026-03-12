@@ -1,0 +1,2 @@
+# RunningDat
+Learning personal project 
